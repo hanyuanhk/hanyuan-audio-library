@@ -1,0 +1,40 @@
+{
+  "grade": "幼兒班 PN",
+  "year": "2026",
+  "label": "2026-2027",
+  "heading": "漢源幼兒班 PN兒歌音頻",
+  "kind": "兒歌音頻",
+  "kindEn": "Nursery Rhyme Audio",
+  "entries": [
+    {
+      "unit": "兒歌",
+      "lecture": "第一首",
+      "title": "小書包",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795964910/PN-%E5%85%92%E6%AD%8C1_%E5%B0%8F%E6%9B%B8%E5%8C%85_yzsigm.mp3"
+    },
+    {
+      "unit": "兒歌",
+      "lecture": "第二首",
+      "title": "吹氣球",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795964915/PN-%E5%85%92%E6%AD%8C2_%E5%90%B9%E6%B0%A3%E7%90%83_caio3w.mp3"
+    },
+    {
+      "unit": "兒歌",
+      "lecture": "第三首",
+      "title": "小手和小腳",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795964911/PN-%E5%85%92%E6%AD%8C3_%E5%B0%8F%E6%89%8B%E5%92%8C%E5%B0%8F%E8%85%B3_rfj6v0.mp3"
+    },
+    {
+      "unit": "兒歌",
+      "lecture": "第四首",
+      "title": "風兒吹",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795964917/PN-%E5%85%92%E6%AD%8C4_%E9%A2%A8%E5%85%92%E5%90%B9_rzg6wa.mp3"
+    },
+    {
+      "unit": "兒歌",
+      "lecture": "第五首",
+      "title": "水果歌",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795964913/PN-%E5%85%92%E6%AD%8C5_%E6%B0%B4%E6%9E%9C%E6%AD%8C_q6v6zv.mp3"
+    }
+  ]
+}
