@@ -2,21 +2,75 @@
   "grade": "K3 IB",
   "year": "2026",
   "label": "2026-2027",
-  "heading": "漢源K3 IB閱讀與寫作",
-  "kind": "閱讀與寫作",
+  "heading": "漢源K3 IB課文音頻",
+  "kind": "課文音頻",
   "kindEn": "",
   "entries": [
     {
       "unit": "階段三",
-      "lecture": "第一單元",
-      "title": "一粒種子",
-      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795780791/K3IB-%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E4%B8%80%E7%B2%92%E7%A8%AE%E5%AD%90_hatqvq.mp3"
+      "lecture": "部首識字第一單元",
+      "title": "玩遊戲",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E7%8E%A9%E9%81%8A%E6%88%B2_n91le8.mp3"
     },
     {
       "unit": "階段三",
-      "lecture": "第一單元",
+      "lecture": "部首識字第一單元",
+      "title": "做運動",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E5%81%9A%E9%81%8B%E5%8B%95_wect8g.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第一單元",
+      "title": "做早操",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E5%81%9A%E6%97%A9%E6%93%8D_izgrzr.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第二單元",
+      "title": "小鴨子",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%BA%8C%E5%96%AE%E5%85%83_%E5%B0%8F%E9%B4%A8%E5%AD%90_vupdn1.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第二單元",
+      "title": "農場真熱鬧",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%BA%8C%E5%96%AE%E5%85%83_%E8%BE%B2%E5%A0%B4%E7%9C%9F%E7%86%B1%E9%AC%A7_jkpihv.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第二單元",
+      "title": "下雨了",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%BA%8C%E5%96%AE%E5%85%83_%E4%B8%8B%E9%9B%A8%E4%BA%86_o2sko1.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第三單元",
+      "title": "老鼠和花貓",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443857/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%89%E5%96%AE%E5%85%83_%E8%80%81%E9%BC%A0%E5%92%8C%E8%8A%B1%E8%B2%93_tvxzxy.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第三單元",
+      "title": "快樂的森林",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443856/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%89%E5%96%AE%E5%85%83_%E5%BF%AB%E6%A8%82%E7%9A%84%E6%A3%AE%E6%9E%97_agqlmj.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "部首識字第三單元",
+      "title": "音樂會",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1796443856/K3IB-%E9%83%A8%E9%A6%96%E8%AD%98%E5%AD%97%E7%AC%AC%E4%B8%89%E5%96%AE%E5%85%83_%E9%9F%B3%E6%A8%82%E6%9C%83_qkmzgn.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "閱讀與寫作第一單元",
       "title": "小鳥小鳥",
       "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795780792/K3IB-%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E5%B0%8F%E9%B3%A5%E5%B0%8F%E9%B3%A5_nowkom.mp3"
+    },
+    {
+      "unit": "階段三",
+      "lecture": "閱讀與寫作第一單元",
+      "title": "一粒種子",
+      "url": "https://res.cloudinary.com/dqydozdk8/video/upload/v1795780791/K3IB-%E7%AC%AC%E4%B8%80%E5%96%AE%E5%85%83_%E4%B8%80%E7%B2%92%E7%A8%AE%E5%AD%90_hatqvq.mp3"
     }
   ]
 }
